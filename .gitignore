@@ -1,0 +1,6 @@
+*.o
+.qmake.stash
+main.moc
+moc_predefs.h
+Mp4SnapTool
+Makefile
